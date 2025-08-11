@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "name": "Anurag Sharma",
+    "title": "Founding Engineer @ Traycer AI Inc.",
+    "tagline": "Building developer tools & delightful products",
+    "email": "hi@yourdomain.com",
+    "resumeUrl": "/static/Anurag_Sharma_Resume.pdf",
+    "theme": {
+      "default": "dark",
+      "colors": { "accent": "#7c3aed", "muted": "#94a3b8", "bg": "#071019" }
+    }
+  },
+  "bio": {
+    "short": "Hi! I'm a Founding Engineer @ Traycer AI Inc. Building developer tools & delightful products",
+    "long": "Hi! I'm a Founding Engineer @ Traycer AI Inc. Building developer tools & delightful products"
+  },
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "Terminal Portfolio",
+      "description": "A terminal-style Next.js portfolio.",
+      "stack": ["Next.js", "Tailwind"],
+      "repo": "https://github.com/anur4ag",
+      "live": "https://",
+      "highlight": true
+    }
+  ],
+  "experience": [
+    {
+      "company": "Traycer AI Inc.",
+      "role": "Founding Engineer",
+      "period": "2024-Present",
+      "summary": "Building developer tools & delightful products"
+    }
+  ],
+  "commands": {
+    "help": "Show available commands",
+    "ls": "List sections",
+    "cat resume.txt": "Download resume",
+    "open projects/<id>": "Open project detail",
+    "clear": "Clear terminal output",
+    "history": "Show previous commands",
+    "whoami": "Show short bio",
+    "email": "Show email"
+  }
+}
